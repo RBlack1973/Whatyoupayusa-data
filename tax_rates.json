@@ -1,0 +1,28 @@
+{
+  "version": "2026-02-20",
+  "source": "Initial test dataset",
+  "states": [
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "state_rate": 0.06,
+      "avg_local_rate": 0.0,
+      "combined_rate": 0.06
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "state_rate": 0.06,
+      "avg_local_rate": 0.0,
+      "combined_rate": 0.06
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "state_rate": 0.053,
+      "avg_local_rate": 0.005,
+      "combined_rate": 0.058
+    }
+  ]
+}
+
